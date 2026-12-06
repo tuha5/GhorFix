@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="Offer" android:textColor="#64748B" android:textSize="12sp" android:textStyle="bold" />
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/swActive" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@+id/btnRemove" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="10dp" android:padding="4dp" android:text="Remove"
+            android:textColor="#DC2626" android:textSize="12sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <EditText android:id="@+id/etTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:hint="Title" android:textSize="14sp" />
+    <EditText android:id="@+id/etSubtitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Subtitle" android:textSize="14sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <EditText android:id="@+id/etOldPrice" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginEnd="6dp" android:hint="Old price" android:inputType="number" android:textSize="14sp" />
+        <EditText android:id="@+id/etPrice" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="New price" android:inputType="number" android:textSize="14sp" />
+    </LinearLayout>
+    <EditText android:id="@+id/etRibbon" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Ribbon text (e.g. 30% OFF)" android:textSize="14sp" />
+    <EditText android:id="@+id/etPromoPct" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Promo percent (for display)" android:inputType="number" android:textSize="14sp" />
+    <EditText android:id="@+id/etTarget" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Target" android:textSize="14sp" />
+    <EditText android:id="@+id/etPreset" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Preset image name" android:textSize="14sp" />
+    <EditText android:id="@+id/etTerms" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Terms (short)" android:textSize="12sp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <EditText android:id="@+id/etStarts" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginEnd="6dp" android:hint="Starts (optional)" android:textSize="12sp" />
+        <EditText android:id="@+id/etEnds" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="Ends (optional)" android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>

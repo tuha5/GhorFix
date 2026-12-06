@@ -1,0 +1,22 @@
+cd mymy-project
+cat > .gitignore << 'EOF'
+# Android build output
+**/build/
+**/.gradle/
+*.apk
+*.aab
+local.properties
+.idea/
+*.iml
+.cxx/
+captures/
+
+# Backend secrets - never commit these
+backend-api/config.php
+backend-api/.my.cnf
+backend-api/*firebase-key.json
+*.pem
+*.jks
+*.keystore
+*.log
+EOF

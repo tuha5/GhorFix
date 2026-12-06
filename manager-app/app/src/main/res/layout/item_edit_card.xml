@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:background="#F8FAFC"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <EditText android:id="@+id/etLabel" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:hint="Card label" android:textSize="13sp" />
+        <TextView android:id="@+id/btnRemoveCard" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:padding="6dp" android:text="X" android:textColor="#DC2626" android:textStyle="bold" />
+    </LinearLayout>
+    <EditText android:id="@+id/etBadge" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Badge (optional, e.g. NEW)" android:textSize="13sp" />
+    <EditText android:id="@+id/etTarget" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Target" android:textSize="13sp" />
+</LinearLayout>

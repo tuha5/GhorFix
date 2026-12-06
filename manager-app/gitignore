@@ -1,0 +1,22 @@
+# Secrets - never commit these
+config.php
+.my.cnf
+*firebase-key.json
+*.pem
+*.jks
+*.keystore
+local.properties
+
+# Build output
+/build/
+*/build/
+.gradle/
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+
+# Logs
+*.log

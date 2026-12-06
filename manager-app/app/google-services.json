@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "644995513118",
+    "project_id": "mymymanager-13d92",
+    "storage_bucket": "mymymanager-13d92.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:644995513118:android:ba8c908d98002002e6e70f",
+        "android_client_info": {
+          "package_name": "com.example.ghorfixmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvoKno_253pYMYcB_fTuDCI1dJzVQZJKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

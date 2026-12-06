@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6F7"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="#312E81"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="4dp">
+
+        <ImageView android:id="@+id/btnBack" android:layout_width="40dp" android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless" android:padding="8dp"
+            android:src="@drawable/ic_arrow_back" app:tint="#FFFFFF" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="4dp" android:text="Payment &amp; Reward Settings"
+            android:textColor="#FFFFFF" android:textSize="17sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="PAY-ONLINE REWARD" android:textColor="#64748B" android:textSize="12sp" android:textStyle="bold" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:background="#FFFFFF" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Reward enabled" android:textColor="#111111" android:textSize="14sp" />
+                <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swRewardEnabled"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:background="#FFFFFF" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Only a user's first online payment earns it" android:textColor="#111111" android:textSize="14sp" />
+                <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swFirstOnly"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <EditText android:id="@+id/etPct" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:background="#FFFFFF" android:hint="Reward percent (0-50)" android:inputType="number" android:padding="14dp" android:textSize="14sp" />
+            <EditText android:id="@+id/etCap" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:background="#FFFFFF" android:hint="Maximum reward (taka)" android:inputType="number" android:padding="14dp" android:textSize="14sp" />
+            <EditText android:id="@+id/etMinOrder" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:background="#FFFFFF" android:hint="Minimum order to earn a reward (taka)" android:inputType="number" android:padding="14dp" android:textSize="14sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="24dp" android:text="BKASH" android:textColor="#64748B" android:textSize="12sp" android:textStyle="bold" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:background="#FFFFFF" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Accept bKash payments" android:textColor="#111111" android:textSize="14sp" />
+                <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swBkash"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <EditText android:id="@+id/etBkashNumber" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:background="#FFFFFF" android:hint="bKash number" android:inputType="phone" android:padding="14dp" android:textSize="14sp" />
+            <EditText android:id="@+id/etBkashType" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:background="#FFFFFF" android:hint="Account type (Personal / Agent / Merchant)" android:padding="14dp" android:textSize="14sp" />
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="24dp" android:text="NAGAD" android:textColor="#64748B" android:textSize="12sp" android:textStyle="bold" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:background="#FFFFFF" android:gravity="center_vertical" android:orientation="horizontal" android:padding="14dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:text="Accept Nagad payments" android:textColor="#111111" android:textSize="14sp" />
+                <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/swNagad"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <EditText android:id="@+id/etNagadNumber" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:background="#FFFFFF" android:hint="Nagad number" android:inputType="phone" android:padding="14dp" android:textSize="14sp" />
+            <EditText android:id="@+id/etNagadType" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:background="#FFFFFF" android:hint="Account type (Personal / Agent / Merchant)" android:padding="14dp" android:textSize="14sp" />
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnSave"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="24dp" android:backgroundTint="#312E81" android:text="Save" />
+        </LinearLayout>
+    </ScrollView>
+
+    <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="3dp" android:indeterminate="true" android:visibility="gone" />
+</LinearLayout>
